@@ -2,13 +2,12 @@
 
 \<div align="center">
 
-\<img src="[https://github.com/ChyonUddin.png?size=200](https://github.com/ChyonUddin.png?size=200)" width="150" height="150" style="border-radius:50%;" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=MD.%20CHYON%20UDDIN&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Developer&descAlignY=55&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=200\&section=header\&text=MD.%20CHYON%20UDDIN\&fontSize=42\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Full-Stack%20Web%20Developer\&descAlignY=55\&descSize=18)" width="100%" />
 
-# MD. CHYON UDDIN
+### 👋 Welcome to My GitHub Profile!
 
-### Backend Developer | Node.js | Express.js
+**BackEnd Developer | JavaScript | Node.js | Express.js**
 
-*Building backend systems, exploring software architecture and solving problems through code.*
 
 \
 
@@ -19,69 +18,67 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Md. Chyon Uddin**, a Backend Developer passionate about building server-side applications, understanding backend architecture and writing clean, maintainable code.
+Hello! I'm **Md Chyon Uddin**, a passionate Web Developer interested in building modern web applications and exploring backend technologies.
 
-- 💻 Focused on Backend Web Development.
+- 💻 Skilled in Backend Web Development.
 - ⚡ Working with JavaScript, Node.js and Express.js.
-- 🔐 Exploring Authentication, Token-Based Authentication and Password Hashing.
+- 🌱 Currently learning **Python and Django**.
 - 🧠 Practicing Data Structures & Algorithms.
-- 🌱 Currently learning Python and Django.
-- 🚀 Interested in building practical, real-world backend applications.
+- 🔍 Exploring Node.js Core Modules and File System operations.
+- 🚀 Interested in building real-world applications and writing clean, maintainable code.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-### Frontend Technologies
+\<table align="center">
+\<tr>
+\<td align="center" width="50%">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js)" />
-\</p>
+### Frontend Development
 
-### Backend Technologies
+\<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind)" />
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
-
-### Currently Learning
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,django](https://skillicons.dev/icons?i=python,django)" />
-\</p>
-
-### Development Tools
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-\</p>
-
----
-
-## 📚 My Learning Journey
+\</td>
+\<td align="center" width="50%">
 
 ### Backend Development
 
-| Topic                | Learning Areas                          |
-| -------------------- | --------------------------------------- |
-| Node.js              | Core Modules, Asynchronous Programming  |
-| File System          | readFile, writeFile, appendFile         |
-| Express.js           | Routing, app.get(), Backend Integration |
-| Authentication       | User Authentication, Authorization      |
-| Token Authentication | Token-Based Authentication              |
-| Security             | Password Hashing                        |
-| Python               | Python Fundamentals                     |
-| Django               | Backend Web Development                 |
+\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
 
-### Data Structures & Algorithms
+\</td>
+\</tr>
+\<tr>
+\<td align="center" width="50%">
 
-| Data Structure / Algorithm | Topics                                |
-| -------------------------- | ------------------------------------- |
-| Array                      | Array Operations                      |
-| String                     | String Manipulation                   |
-| Linked List                | Singly Linked List Operations         |
-| Searching                  | Binary Search                         |
-| Problem Solving            | Logic Building & Algorithmic Thinking |
+### Currently Learning
+
+\<img src="[https://skillicons.dev/icons?i=python,django](https://skillicons.dev/icons?i=python,django)" />
+
+\</td>
+\<td align="center" width="50%">
+
+### Tools & Technologies
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 📚 Learning Journey
+
+| Category        | Topics                                  |
+| --------------- | --------------------------------------- |
+| Node.js         | Core Modules, File System               |
+| File System     | readFile, writeFile, appendFile         |
+| Express.js      | Routing, app.get(), Backend Integration |
+| Data Structures | Singly Linked List                      |
+| Algorithms      | Binary Search, Problem Solving          |
+| Python          | Python Fundamentals                     |
+| Django          | Backend Web Development                 |
 
 ---
 
@@ -133,9 +130,9 @@ Hello! I'm **Md. Chyon Uddin**, a Backend Developer passionate about building se
 
 \<div align="center">
 
-### 💡 Learn. Build. Improve. Repeat.
+### 💡 Keep Learning, Keep Building!
 
-*"Great backend development starts with understanding what's happening behind the scenes."*
+*"Consistency, curiosity and continuous learning make a better developer."*
 
 **Thanks for visiting my profile! 😊**
 
