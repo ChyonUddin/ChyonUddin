@@ -1,16 +1,142 @@
-## Hi there 👋
+ 
+<div align="center">
 
-<!--
-**ChyonUddin/ChyonUddin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=MD.%20CHYON%20UDDIN&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Developer&descAlignY=55&descSize=18" width="100%" />
 
-Here are some ideas to get you started:
+### 👋 Welcome to My GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Full-Stack Web Developer | JavaScript | Node.js | Express.js**
+
+[![Profile Views](https://komarev.com/ghpvc/?username=ChyonUddin&color=0e75b6&style=flat-square)](https://github.com/ChyonUddin)
+[![GitHub followers](https://img.shields.io/github/followers/ChyonUddin?style=flat-square&color=blue)](https://github.com/ChyonUddin?tab=followers)
+[![GitHub Stars](https://img.shields.io/github/stars/ChyonUddin?style=flat-square&color=yellow)](https://github.com/ChyonUddin?tab=repositories)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+Hello! I'm **Md Chyon Uddin**, a passionate Web Developer interested in building modern web applications and exploring backend technologies.
+
+- 💻 Skilled in Frontend and Backend Web Development.
+- ⚡ Working with JavaScript, Node.js and Express.js.
+- 🌱 Currently learning **Python and Django**.
+- 🧠 Practicing Data Structures & Algorithms.
+- 🔍 Exploring Node.js Core Modules and File System operations.
+- 🚀 Interested in building real-world applications and writing clean, maintainable code.
+
+---
+
+## 🛠️ Tech Stack
+
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind" />
+
+</td>
+<td align="center" width="50%">
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### Currently Learning
+
+<img src="https://skillicons.dev/icons?i=python,django" />
+
+</td>
+<td align="center" width="50%">
+
+### Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📚 Learning Journey
+
+| Category | Topics |
+|---|---|
+| Node.js | Core Modules, File System |
+| File System | readFile, writeFile, appendFile |
+| Express.js | Routing, app.get(), Backend Integration |
+| Data Structures | Singly Linked List |
+| Algorithms | Binary Search, Problem Solving |
+| Python | Python Fundamentals |
+| Django | Backend Web Development |
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ChyonUddin&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChyonUddin&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=ChyonUddin&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=ChyonUddin&theme=algolia&no-frame=true&no-bg=true&margin-w=5&row=2&column=4" width="100%" />
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ChyonUddin&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/ChyonUddin">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Keep Learning, Keep Building!
+
+*"Consistency, curiosity and continuous learning make a better developer."*
+
+**Thanks for visiting my profile! 😊**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+
+</div>
